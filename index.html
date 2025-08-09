@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Image Gallery</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <h1>🎨 Modern Image Gallery</h1>
+
+  <!-- Filter Buttons -->
+  <div class="filter-buttons">
+    <button onclick="filterGallery('all')">All</button>
+    <button onclick="filterGallery('music')">Music</button>
+    <button onclick="filterGallery('nature')">Nature</button>
+  </div>
+<!-- Image Grid -->
+<div class="gallery">
+
+  <div class="card nature">
+    <img src="https://picsum.photos/id/1011/600/400" alt="Nature 1" onclick="openLightbox(this)">
+  </div>
+  <div class="card music">
+    <img src="https://picsum.photos/id/1035/600/400" alt="Music 2" onclick="openLightbox(this)">
+  </div>
+  <div class="card nature">
+    <img src="https://picsum.photos/id/1015/600/400" alt="Nature 2" onclick="openLightbox(this)">
+  </div>
+  <div class="card music">
+    <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=600&q=80" alt="Music 3" onclick="openLightbox(this)">
+  </div>
+  <div class="card music">
+    <img src="https://picsum.photos/id/1025/600/400" alt="Music 4" onclick="openLightbox(this)">
+  </div>
+  <div class="card nature">
+    <img src="https://picsum.photos/id/1019/600/400" alt="Nature 3" onclick="openLightbox(this)">
+    </div>
+    <div class="card nature">
+      <img src=" https://picsum.photos/id/1024/600/400" alt="Nature 4" onclick="openLightbox(this)">
+    </div>
+      <div class="card music">
+        <img src="https://picsum.photos/id/1032/600/400" alt="Music 6" onclick="openLightbox(this)">
+        </div>
+        <div class="card nature">
+          <img src="https://picsum.photos/id/1036/600/400" alt="Nature 5" onclick="openLightbox(this)">
+        </div>
+        <div class="card nature">
+          <img src="https://picsum.photos/id/1037/600/400" alt="Nature 6" onclick="openLightbox(this)">
+        </div>
+        <div class="card music">
+          <img src="https://picsum.photos/id/1038/600/400" alt="Music 7" onclick="openLightbox(this)">
+        </div>
+        <div class="card music">
+          <img src="https://picsum.photos/id/1039/600/400" alt="Music 8" onclick="openLightbox(this)">
+        </div>
+        <div class="card nature">
+          <img src="https://picsum.photos/id/1040/600/400" alt="Nature 7" onclick="openLightbox(this)">
+          </div>
+        <div class="card nature">
+          <img src="https://picsum.photos/id/1041/600/400" alt="Nature 8" onclick="openLightbox(this)">
+        </div>
+        <div class="card music">
+          <img src="https://picsum.photos/id/1042/600/400" alt="Music 9" onclick="openLightbox(this)">
+</div>
+
+
+<!-- Lightbox Modal -->
+<div id="lightbox" onclick="closeLightbox(event)">
+  <button class="nav prev" onclick="showPrev(event)">❮</button>
+  <img id="lightbox-img" src="" alt="Zoomed">
+  <button class="nav next" onclick="showNext(event)">❯</button>
+</div>
+
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
